@@ -101,7 +101,7 @@ B.Tech CSE student at **IIIT Bhagalpur** (2024–2028, CGPA 8.48) who builds age
 
 ### 🤝 Let's build something together
 
-Always happy to talk agentic AI, LLM projects and open source. Reach out on [LinkedIn](YOUR_LINKEDIN_URL).
+Always happy to talk agentic AI, LLM projects and open source. Reach out on [LinkedIn](www.linkedin.com/in/nivedita-kasaudhan-672070337).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:A78BFA&height=100&section=footer" width="100%" alt="footer banner" />
 
